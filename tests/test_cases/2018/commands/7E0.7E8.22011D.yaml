@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22011D
+test_cases:
+- expected_values:
+    CARAVAN_ECT: 100
+  response: 7E80462011DA4
+- expected_values:
+    CARAVAN_ECT: 101
+  response: 7E80462011DA5
+- expected_values:
+    CARAVAN_ECT: 102
+  response: 7E80462011DA6
+- expected_values:
+    CARAVAN_ECT: 103
+  response: 7E80462011DA7
+- expected_values:
+    CARAVAN_ECT: 104
+  response: 7E80462011DA8

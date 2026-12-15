@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2206C2
+test_cases:
+- expected_values:
+    CARAVAN_INT_CAM_1_OFFSET: -2.7
+  response: 7E8056206C2FFE5
+- expected_values:
+    CARAVAN_INT_CAM_1_OFFSET: -2.5
+  response: 7E8056206C2FFE7
+- expected_values:
+    CARAVAN_INT_CAM_1_OFFSET: -2.4
+  response: 7E8056206C2FFE8
+- expected_values:
+    CARAVAN_INT_CAM_1_OFFSET: -2.3
+  response: 7E8056206C2FFE9
+- expected_values:
+    CARAVAN_INT_CAM_1_OFFSET: -2.2
+  response: 7E8056206C2FFEA
+- expected_values:
+    CARAVAN_INT_CAM_1_OFFSET: -2.1
+  response: 7E8056206C2FFEB
+- expected_values:
+    CARAVAN_INT_CAM_1_OFFSET: -2
+  response: 7E8056206C2FFEC

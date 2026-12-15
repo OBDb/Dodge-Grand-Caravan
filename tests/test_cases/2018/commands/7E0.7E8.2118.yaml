@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2118
+test_cases:
+- expected_values:
+    CARAVAN_ATF_T_V_2: 134.73438
+  response: 7E805611821AF84
+- expected_values:
+    CARAVAN_ATF_T_V_2: 136.07812
+  response: '7E8056118220584'
+- expected_values:
+    CARAVAN_ATF_T_V_2: 140.09375
+  response: '7E8056118230684'
+- expected_values:
+    CARAVAN_ATF_T_V_2: 143.90625
+  response: 7E805611823FA84

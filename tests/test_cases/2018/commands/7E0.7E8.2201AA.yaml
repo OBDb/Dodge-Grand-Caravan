@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2201AA
+test_cases:
+- expected_values:
+    CARAVAN_KNOCK_SENS_2: 0.49317
+  response: 7E8056201AA1940
+- expected_values:
+    CARAVAN_KNOCK_SENS_2: 0.52247
+  response: 7E8056201AA1AC0
+- expected_values:
+    CARAVAN_KNOCK_SENS_2: 0.56641
+  response: 7E8056201AA1D00
+- expected_values:
+    CARAVAN_KNOCK_SENS_2: 1.06447
+  response: 7E8056201AA3680

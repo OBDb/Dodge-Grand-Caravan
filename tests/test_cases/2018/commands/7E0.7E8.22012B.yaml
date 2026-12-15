@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22012B
+test_cases:
+- expected_values:
+    CARAVAN_CAT_MODEL_T: 578
+  response: 7E80562012B0242
+- expected_values:
+    CARAVAN_CAT_MODEL_T: 589
+  response: 7E80562012B024D

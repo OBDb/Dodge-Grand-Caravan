@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220944
+test_cases:
+- expected_values:
+    CARAVAN_BRAKE_BOOSTER_P: 63.6
+  response: 7E80562094418D8
+- expected_values:
+    CARAVAN_BRAKE_BOOSTER_P: 64.7
+  response: '7E8056209441946'
+- expected_values:
+    CARAVAN_BRAKE_BOOSTER_P: 65.25
+  response: 7E805620944197D
+- expected_values:
+    CARAVAN_BRAKE_BOOSTER_P: 65.8
+  response: 7E80562094419B4
+- expected_values:
+    CARAVAN_BRAKE_BOOSTER_P: 74.6
+  response: 7E8056209441D24
+- expected_values:
+    CARAVAN_BRAKE_BOOSTER_P: 75.15
+  response: 7E8056209441D5B

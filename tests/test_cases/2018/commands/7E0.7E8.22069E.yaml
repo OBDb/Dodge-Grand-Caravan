@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22069E
+test_cases:
+- expected_values:
+    CARAVAN_VARIABLE_VLV_TIM_OIL_P: 180
+  response: 7E80462069E2D
+- expected_values:
+    CARAVAN_VARIABLE_VLV_TIM_OIL_P: 184
+  response: 7E80462069E2E
+- expected_values:
+    CARAVAN_VARIABLE_VLV_TIM_OIL_P: 188
+  response: 7E80462069E2F
+- expected_values:
+    CARAVAN_VARIABLE_VLV_TIM_OIL_P: 340
+  response: 7E80462069E55

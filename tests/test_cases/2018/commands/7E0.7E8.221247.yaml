@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221247
+test_cases:
+- expected_values:
+    CARAVAN_THROTTLE_INLET_P: 98.84375
+  response: 7E8056212473DC7
+- expected_values:
+    CARAVAN_THROTTLE_INLET_P: 98.85
+  response: 7E8056212473DC8

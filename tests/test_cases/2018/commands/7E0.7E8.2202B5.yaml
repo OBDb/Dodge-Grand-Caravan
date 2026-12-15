@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2202B5
+test_cases:
+- expected_values:
+    CARAVAN_REQUIRED_FUEL_CHG_4: 9.64062
+  response: 7E8056202B50269
+- expected_values:
+    CARAVAN_REQUIRED_FUEL_CHG_4: 11.4375
+  response: 7E8056202B502DC
+- expected_values:
+    CARAVAN_REQUIRED_FUEL_CHG_4: 12.42188
+  response: 7E8056202B5031B

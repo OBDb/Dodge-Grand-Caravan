@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22040F
+test_cases:
+- expected_values:
+    CARAVAN_FLI_7E0: 0.5688
+  response: 7E80562040F0001
+- expected_values:
+    CARAVAN_FLI_7E0: 24.4584
+  response: 7E80562040F002B
+- expected_values:
+    CARAVAN_FLI_7E0: 25.0272
+  response: 7E80562040F002C

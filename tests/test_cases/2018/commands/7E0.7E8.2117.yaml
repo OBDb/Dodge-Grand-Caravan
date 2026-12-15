@@ -1,0 +1,34 @@
+command_id: 7E0.7E8.2117
+test_cases:
+- expected_values:
+    CARAVAN_LINE_P: 116
+    CARAVAN_LINE_P_DUTY: 5.08092
+  response: 7E80761170D00746D87
+- expected_values:
+    CARAVAN_LINE_P: 118
+    CARAVAN_LINE_P_DUTY: 5.08092
+  response: 7E80761170D00766E87
+- expected_values:
+    CARAVAN_LINE_P: 119
+    CARAVAN_LINE_P_DUTY: 5.08092
+  response: 7E80761170D00776F87
+- expected_values:
+    CARAVAN_LINE_P: 120
+    CARAVAN_LINE_P_DUTY: 5.08092
+  response: 7E80761170D00787087
+- expected_values:
+    CARAVAN_LINE_P: 121
+    CARAVAN_LINE_P_DUTY: 5.08092
+  response: 7E80761170D00797187
+- expected_values:
+    CARAVAN_LINE_P: 122
+    CARAVAN_LINE_P_DUTY: 5.08092
+  response: 7E80761170D007A7287
+- expected_values:
+    CARAVAN_LINE_P: 123
+    CARAVAN_LINE_P_DUTY: 5.08092
+  response: 7E80761170D007B7387
+- expected_values:
+    CARAVAN_LINE_P: 122
+    CARAVAN_LINE_P_DUTY: 5.09008
+  response: 7E80761170D067A7287

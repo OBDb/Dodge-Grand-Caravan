@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220236
+test_cases:
+- expected_values:
+    CARAVAN_INJ_WIDTH_CYL_3: 1.88
+  response: '7E80762023600000758'
+- expected_values:
+    CARAVAN_INJ_WIDTH_CYL_3: 2.04
+  response: 7E807620236000007F8
+- expected_values:
+    CARAVAN_INJ_WIDTH_CYL_3: 2.048
+  response: '7E80762023600000800'
+- expected_values:
+    CARAVAN_INJ_WIDTH_CYL_3: 2.36
+  response: '7E80762023600000938'

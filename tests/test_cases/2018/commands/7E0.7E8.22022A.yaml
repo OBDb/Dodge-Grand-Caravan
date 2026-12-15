@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22022A
+test_cases:
+- expected_values:
+    CARAVAN_EOP: 26.1
+  response: 7E80462022A2D
+- expected_values:
+    CARAVAN_EOP: 26.68
+  response: 7E80462022A2E
+- expected_values:
+    CARAVAN_EOP: 27.26
+  response: 7E80462022A2F
+- expected_values:
+    CARAVAN_EOP: 48.14
+  response: 7E80462022A53

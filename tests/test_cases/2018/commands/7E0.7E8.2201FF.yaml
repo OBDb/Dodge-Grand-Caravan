@@ -4,5 +4,5 @@ test_cases:
     CARAVAN_IAT_01FF: 35
   response: 7E8056201FF0063
 - expected_values:
-    CARAVAN_IAT_01FF: 50
-  response: 7E8056201FF0072
+    CARAVAN_IAT_01FF: 53
+  response: 7E8056201FF0075

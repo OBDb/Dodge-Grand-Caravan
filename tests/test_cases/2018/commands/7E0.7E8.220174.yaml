@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220174
 test_cases:
 - expected_values:
-    CARAVAN_MAP: 40.4
-  response: 7E80562017400CA
+    CARAVAN_MAP: 39.6
+  response: 7E80562017400C6
 - expected_values:
     CARAVAN_MAP: 43.2
   response: 7E80562017400D8

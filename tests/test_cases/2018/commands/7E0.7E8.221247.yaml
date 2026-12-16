@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     CARAVAN_THROTTLE_INLET_P: 98.85
   response: 7E8056212473DC8
+- expected_values:
+    CARAVAN_THROTTLE_INLET_P: 99.1875
+  response: 7E8056212473DFE

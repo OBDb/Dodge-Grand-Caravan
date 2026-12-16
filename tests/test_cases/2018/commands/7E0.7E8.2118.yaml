@@ -7,8 +7,8 @@ test_cases:
     CARAVAN_ATF_T_V_2: 136.07812
   response: '7E8056118220584'
 - expected_values:
-    CARAVAN_ATF_T_V_2: 140.09375
-  response: '7E8056118230684'
-- expected_values:
     CARAVAN_ATF_T_V_2: 143.90625
   response: 7E805611823FA84
+- expected_values:
+    CARAVAN_ATF_T_V_2: 152.51562
+  response: '7E8056118262104'

@@ -4,8 +4,8 @@ test_cases:
     CARAVAN_ATF_T_VAR_3: 85.98438
   response: 7E80562B010157F
 - expected_values:
-    CARAVAN_ATF_T_VAR_3: 103.76562
-  response: 7E80562B01019F1
+    CARAVAN_ATF_T_VAR_3: 115.8125
+  response: 7E80562B0101CF4
 - expected_values:
     CARAVAN_ATF_T_VAR_3: 164.04688
   response: 7E80562B0102903

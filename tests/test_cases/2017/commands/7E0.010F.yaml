@@ -7,5 +7,14 @@ test_cases:
     IAT: 26
   response: 7E803410F42
 - expected_values:
+    IAT: 31
+  response: 7E803410F47
+- expected_values:
+    IAT: 32
+  response: 7E803410F48
+- expected_values:
+    IAT: 33
+  response: 7E803410F49
+- expected_values:
     IAT: 55
   response: 7E803410F5F

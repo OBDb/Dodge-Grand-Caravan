@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     CARAVAN_ODO: 179961.856
   response: 7E80562043B55D0
+- expected_values:
+    CARAVAN_ODO: 183320.576
+  response: 7E80562043B576A
